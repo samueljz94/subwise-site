@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Subwise Support</title>
+  <style>
+    :root { font: 17px/1.6 -apple-system, BlinkMacSystemFont, sans-serif; color-scheme: light dark; }
+    body { margin: 0; background: Canvas; color: CanvasText; }
+    main { max-width: 720px; margin: auto; padding: 64px 24px 96px; }
+    .mark { color: #2fc79f; font-size: 42px; }
+    h1 { font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.08; margin: 12px 0 32px; }
+    h2 { margin: 32px 0 8px; font-size: 1.2rem; }
+    p { margin: 0; color: color-mix(in srgb, CanvasText 72%, Canvas); }
+    a { color: #1ca980; }
+    .card { margin-top: 32px; padding: 20px; border-radius: 18px; background: color-mix(in srgb, CanvasText 6%, Canvas); }
+  </style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">◌</div>
+  <h1>Subwise Support</h1>
+
+  <h2>Notifications are missing</h2>
+  <p>Check Renewal Reminders in Subwise Settings, then confirm notifications are allowed in iOS Settings.</p>
+
+  <h2>A widget looks out of date</h2>
+  <p>Widgets show the account currently selected in Subwise and refresh their dates each day. Open Subwise after editing a subscription so WidgetKit receives the change straight away.</p>
+
+  <h2>Cancelling a subscription you track</h2>
+  <p>Subwise never contacts a service or your bank, so it cannot cancel anything by itself. Open the subscription and tap Cancel Subscription: Subwise shows the date to cancel by, asks how you pay, and opens the right place — your Apple Account subscriptions, Google Play, the service's own account page, or a web search. When you're done, tap I've Cancelled It so the plan stops counting towards your totals and reminders.</p>
+
+  <h2>Purchases and refunds</h2>
+  <p>Subwise is bought once from the App Store for a single price, with every feature included and no in-app purchases or subscriptions. Apple handles the charge, re-downloads on your other devices and refund requests at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+
+  <h2>Restore your data</h2>
+  <p>If Subwise opens, go to Settings → Data &amp; Backups. Use Automatic Backups to choose one of the protected local recovery copies, or Import Backup to select an exported Subwise JSON file. Imported data is validated before it changes the local database, and Subwise preserves the current library in another recovery copy before replacement.</p>
+  <p>If Subwise cannot open its data store, choose Export Recovery Backup first. Save the JSON file somewhere outside the app, then reinstall or reset only after confirming the export completed. Open the fresh app and use Import Backup → Replace. If no recovery action is available, do not delete the app; contact support with the exact message shown.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">Feature requests and feedback</h2>
+    <p>Open Subwise → Settings → Feedback &amp; Roadmap to post an idea or see what is planned next — no account is required to post or vote. Both are reachable directly: the <a href="https://subwise.featurebase.app/">feature request board</a> and the <a href="https://subwise.featurebase.app/roadmap">roadmap</a>.</p>
+  </div>
+
+  <p style="margin-top:40px"><a href="privacy.html">Read the Subwise Privacy Policy</a></p>
+</main>
+</body>
+</html>

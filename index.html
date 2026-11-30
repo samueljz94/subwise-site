@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Subwise keeps every subscription in one place: what it costs, when it renews, and when a free trial ends. Private by design.">
+  <link rel="icon" type="image/png" href="app/icon-180.png">
+  <link rel="apple-touch-icon" href="app/icon-180.png">
+  <title>Subwise: know what your subscriptions cost</title>
+  <style>
+    :root { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color-scheme: light dark; --accent: #0f7a64; --accent-on: #fff; }
+    @media (prefers-color-scheme: dark) { :root { --accent: #2fc79f; --accent-on: #04241c; } }
+    body { margin: 0; background: Canvas; color: CanvasText; }
+    main { max-width: 760px; margin: auto; padding: 72px 24px 64px; }
+    .icon { width: 96px; height: 96px; border-radius: 22%; box-shadow: 0 12px 40px rgb(15 122 100 / 0.25); }
+    h1 { font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1.05; letter-spacing: -0.03em; margin: 28px 0 16px; }
+    .lede { font-size: 1.25rem; color: color-mix(in srgb, CanvasText 70%, Canvas); margin: 0 0 32px; max-width: 34ch; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .button { display: inline-block; padding: 14px 26px; border-radius: 999px; background: var(--accent); color: var(--accent-on); font-weight: 600; text-decoration: none; }
+    .soon { color: color-mix(in srgb, CanvasText 60%, Canvas); font-size: 0.95rem; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 56px 0; padding: 0; list-style: none; }
+    .features li { padding: 20px; border-radius: 18px; background: color-mix(in srgb, CanvasText 5%, Canvas); }
+    .features strong { display: block; margin-bottom: 4px; }
+    .features span { color: color-mix(in srgb, CanvasText 70%, Canvas); }
+    a { color: var(--accent); }
+    footer { display: flex; gap: 20px; flex-wrap: wrap; padding-top: 24px; border-top: 1px solid color-mix(in srgb, CanvasText 15%, Canvas); color: color-mix(in srgb, CanvasText 60%, Canvas); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <img class="icon" src="app/icon-180.png" alt="">
+  <h1>Know what your subscriptions really cost.</h1>
+  <p class="lede">Subwise keeps every subscription in one place: what it costs each month, when it renews, and when a free trial is about to start charging.</p>
+  <div class="actions">
+    <a class="button" href="app/">Try Subwise on the web</a>
+    <span class="soon">Coming soon to iPhone and iPad.</span>
+  </div>
+
+  <ul class="features">
+    <li><strong>Every renewal, on time</strong><span>A calendar of what's due, and reminders before a charge or the end of a trial.</span></li>
+    <li><strong>Honest totals</strong><span>What's been charged and what's still to come, kept apart. Every price change is remembered.</span></li>
+    <li><strong>Private by design</strong><span>No account and no tracking. Your subscriptions stay on your devices.</span></li>
+  </ul>
+
+  <footer>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
